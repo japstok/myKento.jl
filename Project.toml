@@ -1,0 +1,7 @@
+name = "myKento"
+uuid = "dab152e5-f1a6-4237-afc1-d7445e58cddf"
+authors = ["japstok <kentokado@gmail.com>"]
+version = "0.0.1"
+
+[compat]
+julia = "1.10"
